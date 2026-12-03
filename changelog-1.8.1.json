@@ -1,0 +1,24 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.8.1",
+      "build": 202612031205,
+      "zh": [
+        "代码块流式输出更稳定。修复了输出过程中反复触发高亮的问题。",
+        "任务看板。待查看的任务可以直接归档。取消归档时，如果 Paseo 能恢复已移除的 worktree，会先重建它。聚焦卡片后，可直接用 A 归档或取消归档，用 Shift+A 切换已归档泳道。修复了窗口缩放时筛选标签闪动的问题。 (#58 BY @didodim) (#81 BY @alfred0zhu)",
+        "文件预览。在任务详情里点链接即可预览文件，返回时保留原来的详情和滚动位置。点击编辑记录里的文件路径可看完整文件，差异有独立入口。macOS 上没有默认打开应用的文件会在访达中定位。 (#73 BY @djbclark)",
+        "时间线与工具。长段思考可以折叠。新增 Antigravity 计划与问答、Codex agent 通知和 Oh My Pi 代码运行卡片。可以按工具名或 MCP 服务名，把指定调用交给 Paseo 或其他插件渲染。",
+        "翻译、图片与表格。可翻译后台任务标题、详情中的选中文本和全屏预览内容。手机上长按回复图片可复制路径或引用路径，网页和桌面端可将回复图片作为附件引用。选中表格行导出图片时，文字更清晰。",
+        "显示与安装修复。手机详情的选中标签更易辨认，触屏操作按钮会给进度留出空间。修复了展开轮次里的回复分隔线间距、网页提示词气泡被长词撑出边界，以及 Windows 安装时因构建进程占用文件而导致的清理失败。 (#82 BY @RawSalmon69)"
+      ],
+      "en": [
+        "Steadier streaming code blocks. Fixed repeated highlighting while code streams in.",
+        "Tasks board. Archive tasks directly from Needs Review. Unarchiving rebuilds a removed worktree when Paseo can restore it. Press A on a focused card to archive or unarchive it, and Shift+A to toggle the Archived lane. Filter labels stay steady as the window resizes. (#58 BY @didodim) (#81 BY @alfred0zhu)",
+        "File previews. Open linked files from task details and return to the same view and scroll position. Click an edited file’s path to see the full file, with a separate action for the diff. On macOS, files without a default app are revealed in Finder. (#73 BY @djbclark)",
+        "Timeline and tools. Fold long reasoning passages. New cards show Antigravity plans and questions, Codex agent notices, and Oh My Pi code runs. Choose which tools or MCP servers Paseo or another plugin renders.",
+        "Translation, images, and tables. Translate background task titles, selected text in details, and full-screen preview content. On phones, long-press a reply image to copy or quote its path. On web and desktop, quote reply images as attachments. Exported table selections have sharper text.",
+        "Layout and installation fixes. Selected tabs are clearer in phone details, and touch actions leave room for progress indicators. Fixed reply divider spacing in expanded turns, long words overflowing the web prompt bubble, and Windows installation cleanup when the build process held files open. (#82 BY @RawSalmon69)"
+      ]
+    }
+  ]
+}
