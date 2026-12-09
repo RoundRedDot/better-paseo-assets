@@ -1,0 +1,38 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.8.3",
+      "build": 202612091618,
+      "zh": [
+        "# 时间线与任务",
+        "已完成的回复会保留当时使用的模型和思考强度，切换输入框设置后也能回看。",
+        "支持读取 Windows 上通过 npm 安装的 Codex 的子任务详情。",
+        "待办更新和清单在工作过程中显示得更紧凑，重复的待办更新行会折叠。",
+        "触屏上翻译按钮会避开通知正文和时间。展开长通知时，操作按钮仍留在首行。",
+        "修复 Paseo 0.20 桌面端「Agent 步骤」弹出菜单标题被裁切的问题。 (#105 BY @roger-0514)",
+        "# Markdown 与图片",
+        "在回复中渲染 LaTeX 公式（需要 Paseo 0.20 或更新版本），支持展开和折叠 Markdown 详情块。",
+        "将飞书提及显示为可复制的 @姓名，并保留数值范围中的单个波浪线。",
+        "恢复 Codex 文件卡片的图片缩略图，并预览 Paseo 保存的模型或工具输出图片。",
+        "在网页端按 Esc 可以关闭全屏图片，同时让运行中的 Agent 继续工作。"
+      ],
+      "en": [
+        "# Timeline and tasks",
+        "Completed reply footers keep the model and thinking level used for that turn, even after you change the composer settings.",
+        "Load subtask details for npm-installed Codex on Windows.",
+        "Show todo updates and checklists more compactly in work details, and collapse duplicate update rows.",
+        "Keep the translate button clear of notice text and timestamps on touch devices. Controls stay on the first line when long notices expand.",
+        "Fix the clipped title in the Agent steps popover on Paseo 0.20 desktop. (#105 BY @roger-0514)",
+        "# Markdown and images",
+        "Render LaTeX in replies (requires Paseo 0.20 or later) and support expandable Markdown details blocks.",
+        "Display Feishu/Lark mentions as copyable @Name text and preserve single tildes in numeric ranges.",
+        "Restore image thumbnails on Codex file cards and preview model or tool images saved by Paseo.",
+        "Press Esc to close fullscreen images on web while the agent keeps running."
+      ],
+      "markdown": {
+        "zh": "### 时间线与任务\n\n- 已完成的回复会保留当时使用的模型和思考强度，切换输入框设置后也能回看。\n- 支持读取 Windows 上通过 npm 安装的 Codex 的子任务详情。\n- 待办更新和清单在工作过程中显示得更紧凑，重复的待办更新行会折叠。\n- 触屏上翻译按钮会避开通知正文和时间。展开长通知时，操作按钮仍留在首行。\n- 修复 Paseo 0.20 桌面端「Agent 步骤」弹出菜单标题被裁切的问题。 ([#105](https://github.com/RoundRedDot/better-paseo/pull/105) BY [@roger-0514](https://github.com/roger-0514))\n\n### Markdown 与图片\n\n- 在回复中渲染 LaTeX 公式（需要 Paseo 0.20 或更新版本），支持展开和折叠 Markdown 详情块。\n- 将飞书提及显示为可复制的 `@姓名`，并保留数值范围中的单个波浪线。\n- 恢复 Codex 文件卡片的图片缩略图，并预览 Paseo 保存的模型或工具输出图片。\n- 在网页端按 `Esc` 可以关闭全屏图片，同时让运行中的 Agent 继续工作。",
+        "en": "### Timeline and tasks\n\n- Completed reply footers keep the model and thinking level used for that turn, even after you change the composer settings.\n- Load subtask details for npm-installed Codex on Windows.\n- Show todo updates and checklists more compactly in work details, and collapse duplicate update rows.\n- Keep the translate button clear of notice text and timestamps on touch devices. Controls stay on the first line when long notices expand.\n- Fix the clipped title in the Agent steps popover on Paseo 0.20 desktop. ([#105](https://github.com/RoundRedDot/better-paseo/pull/105) BY [@roger-0514](https://github.com/roger-0514))\n\n### Markdown and images\n\n- Render LaTeX in replies (requires Paseo 0.20 or later) and support expandable Markdown details blocks.\n- Display Feishu/Lark mentions as copyable `@Name` text and preserve single tildes in numeric ranges.\n- Restore image thumbnails on Codex file cards and preview model or tool images saved by Paseo.\n- Press `Esc` to close fullscreen images on web while the agent keeps running."
+      }
+    }
+  ]
+}
