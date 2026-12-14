@@ -1,0 +1,42 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.9.0",
+      "build": 202612140939,
+      "zh": [
+        "# 任务看板",
+        "任务用量有变化时自动更新。隐藏的详情页暂停读取消息和用量，减少后台请求。",
+        "在一个看板查看多台主机的任务，按主机筛选。主机颜色和图标会在设备间同步。",
+        "从任务详情的「消息」页预览完整对话。桌面端可拖动调整预览宽度，按 Esc 或 Backspace 返回。",
+        "失败的子任务可以单独标为已读，也可以随父任务一起标记。再次失败时仍会出现在「待查看」。",
+        "支持的 Paseo 0.21.0 及以上客户端默认显示侧栏任务概览。点击计数直达对应泳道，也可切回旧版计数。",
+        "搜索会移除已断开主机的过期结果。点击带行号的源码链接，可在工作区打开对应位置。",
+        "# 对话与文件",
+        "使用兼容 OpenAI 的翻译服务时，行内译文和整段回复的译文会边生成边显示。",
+        "展开 Paseo 工具卡片可查看原文。飞书决策卡片支持翻译和查看原始 JSON。",
+        "可通过主机终端用 Vim 或 Neovim 打开文件。修复了部分 Windows 文件链接和图片路径无法识别的问题。",
+        "修复了多条 Codex 回复引用同一路径时预览图错位的问题。",
+        "恢复桌面聊天和全屏预览中的右键复制图片功能。 (#123 BY @HappySean2845)"
+      ],
+      "en": [
+        "# Tasks",
+        "Usage updates as it changes. Hidden task details pause message and usage requests to reduce background activity.",
+        "See tasks from multiple hosts on one board and filter by host. Host colors and icons sync across devices.",
+        "Preview the full conversation from the Messages tab in task details. On desktop, drag to resize the preview and press Esc or Backspace to go back.",
+        "Mark failed subtasks as read individually or with their parent. New failures still appear in Review.",
+        "Supported Paseo clients starting with 0.21.0 show the sidebar overview by default. Click a count to jump to its lane, or switch back to Classic in settings.",
+        "Search drops stale results from disconnected hosts. Open source links with line numbers directly at the relevant lines in your workspace.",
+        "# Chat and files",
+        "With an OpenAI-compatible translation service, inline and full-reply translations appear as they stream.",
+        "Expand Paseo tool cards to see the raw text. Feishu decision cards now support translation and a raw JSON view.",
+        "Open files in Vim or Neovim through the host terminal. Fixed recognition of Windows file links and image paths with a leading slash.",
+        "Fixed mismatched image previews when multiple Codex replies reference the same path.",
+        "Restored right-click image copying in desktop chats and full-screen previews. (#123 BY @HappySean2845)"
+      ],
+      "markdown": {
+        "zh": "### 任务看板\n\n- 任务用量有变化时自动更新。隐藏的详情页暂停读取消息和用量，减少后台请求。\n- 在一个看板查看多台主机的任务，按主机筛选。主机颜色和图标会在设备间同步。\n- 从任务详情的「消息」页预览完整对话。桌面端可拖动调整预览宽度，按 Esc 或 Backspace 返回。\n- 失败的子任务可以单独标为已读，也可以随父任务一起标记。再次失败时仍会出现在「待查看」。\n- 支持的 Paseo 0.21.0 及以上客户端默认显示侧栏任务概览。点击计数直达对应泳道，也可切回旧版计数。\n- 搜索会移除已断开主机的过期结果。点击带行号的源码链接，可在工作区打开对应位置。\n\n### 对话与文件\n\n- 使用兼容 OpenAI 的翻译服务时，行内译文和整段回复的译文会边生成边显示。\n- 展开 Paseo 工具卡片可查看原文。飞书决策卡片支持翻译和查看原始 JSON。\n- 可通过主机终端用 Vim 或 Neovim 打开文件。修复了部分 Windows 文件链接和图片路径无法识别的问题。\n- 修复了多条 Codex 回复引用同一路径时预览图错位的问题。\n- 恢复桌面聊天和全屏预览中的右键复制图片功能。 ([#123](https://github.com/RoundRedDot/better-paseo/pull/123) BY [@HappySean2845](https://github.com/HappySean2845))",
+        "en": "### Tasks\n\n- Usage updates as it changes. Hidden task details pause message and usage requests to reduce background activity.\n- See tasks from multiple hosts on one board and filter by host. Host colors and icons sync across devices.\n- Preview the full conversation from the Messages tab in task details. On desktop, drag to resize the preview and press Esc or Backspace to go back.\n- Mark failed subtasks as read individually or with their parent. New failures still appear in Review.\n- Supported Paseo clients starting with 0.21.0 show the sidebar overview by default. Click a count to jump to its lane, or switch back to Classic in settings.\n- Search drops stale results from disconnected hosts. Open source links with line numbers directly at the relevant lines in your workspace.\n\n### Chat and files\n\n- With an OpenAI-compatible translation service, inline and full-reply translations appear as they stream.\n- Expand Paseo tool cards to see the raw text. Feishu decision cards now support translation and a raw JSON view.\n- Open files in Vim or Neovim through the host terminal. Fixed recognition of Windows file links and image paths with a leading slash.\n- Fixed mismatched image previews when multiple Codex replies reference the same path.\n- Restored right-click image copying in desktop chats and full-screen previews. ([#123](https://github.com/RoundRedDot/better-paseo/pull/123) BY [@HappySean2845](https://github.com/HappySean2845))"
+      }
+    }
+  ]
+}

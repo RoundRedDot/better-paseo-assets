@@ -324,6 +324,11 @@
       "hash": "6ce8e6bdffe4b8ae7e1c90691a4137f98e834c87",
       "version": "1.8.3",
       "build": 202612100033
+    },
+    {
+      "hash": "e67ea3fd403801cae20b6fe844edae0707ef8762",
+      "version": "1.9.0",
+      "build": 202612140939
     }
   ]
 }
