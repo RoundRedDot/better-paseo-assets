@@ -1,0 +1,72 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.10.0",
+      "build": 202612200227,
+      "zh": [
+        "# 性能与移动端",
+        "看板批量处理任务更新时开销更低，历史任务分页、父任务读取和看板轮询发出的请求也更少，列表加载和切换更顺畅。",
+        "在支持的 Paseo 客户端上，移动端任务看板铺满屏幕底部，Android 不再留出底部空白条；列表末尾、新任务提示和回到最新按钮会按系统安全区留白，Android 上的任务详情浮层也按实际可用高度适配。",
+        "适配 Paseo 0.22：修复 0.22 daemon 连接和 Agent 工作流，让 Agent 列表、订阅与独立任务状态、归档与删除通知以及沙箱路径正常显示。",
+        "# 文件与预览",
+        "在支持的桌面客户端上，聊天里的文件链接和网页链接可在对话右侧打开，查看代码、网页、Markdown 或 PDF 时不用离开对话；文件悬浮卡片也支持用本地应用打开。",
+        "HTML 和 SVG 可在对话内预览并切换源码与渲染效果，手机端也支持 HTML 预览；Codex 生成的可视化内容会显示为 HTML 文件卡片。",
+        "工作区文件面板新增 Markdown、图片和文本预览；HTML、Markdown、图片、PDF 及常见文本和代码文件现在都能在 Paseo 内打开。文本预览可切回源代码，并支持 Mermaid 图表、JSON 树和 CSV/TSV 表格视图。",
+        "支持的客户端可直接预览 PDF 文件。Android 原生端暂不支持 PDF 预览。",
+        "消息里只写文件名或部分路径时，会在工作区中自动查找对应文件，多个仓库并列的工作区同样适用。",
+        "远程主机上的 HTML 链接会在任务所在主机上预览，侧边栏也能查看远程代码文件和图片。侧边栏文件预览改为可拖动的底部抽屉，按 Esc 或 Backspace 即可返回。",
+        "上传的图片现可在提示词和任务详情中预览。",
+        "内置常用网站、开发工具和 Agent 站点的链接图标，离线或站点未提供图标时也能正常显示。",
+        "# 任务看板",
+        "Paseo 判定为等待中的任务（如等待后台命令、provider 子任务或其他 Agent）会留在「运行中」泳道，并在卡片底部标出等待内容；仍有子任务在运行的失败父任务也会留在「运行中」。",
+        "provider 子任务现支持保留未读、归档和取消归档，桌面端、手机端、任务详情和右键菜单都能操作。",
+        "标签的新增、改名和删除会实时同步，卡片和筛选统一使用同一个名称，筛选也不会因为大小写变化或列表刷新而失效。",
+        "不同主机上 ID 相同的任务和 provider 子任务会分开显示和操作，不会串到另一台主机；任务详情和问题弹窗也会优先标出所属主机。",
+        "工作区列表或订阅读取失败后会自动重试，避免漏掉任务，旧版 Paseo 上也生效。",
+        "双击或双点泳道空白处可折叠泳道，侧栏概览可一键清除筛选。过长的待办和子任务改为在卡片内滚动并在边缘渐隐提示可滚动，长标题和卡片标题气泡也支持滚动查看。",
+        "# 对话与时间线",
+        "失败的文件、命令、搜索、网络和 MCP 调用会折叠进「工作过程」卡片并显示失败数量；点开后可直接筛选出失败项。",
+        "飞书桥接消息会把阶段标签显示为状态标签，折叠用户消息中的桥接规则和上下文；单选决策卡片支持直接点选预填到输入框（没有输入框时改为复制），各 provider 的回复都适用。",
+        "宽表格会先换行适配屏幕，超出宽度时右侧显示阴影提示可横向滚动；单元格里的显式 HTML 换行会正常渲染，链接后重复的括号目标也会隐藏。",
+        "详情预览文字改为按比例缩放，默认跟随对话字号，可通过工具栏、快捷键或双指捏合调整；同一主机下的设备共用缩放比例。",
+        "时间线工具卡片精简为只保留复制和翻译按钮（其他复制操作仍在行菜单和详情工具栏里）。提示、通知和系统卡片改为无背景的状态行，触屏上的通知仍保留翻译按钮。",
+        "Claude 已作答的 AskUserQuestion 现在会显示为问题卡片；手机端问题分页改为分段标签，去掉了重复分页。",
+        "感谢外部贡献者：(#127 BY @alfred0zhu)，(#128 BY @lamlamtechnology, @lamzy002)。"
+      ],
+      "en": [
+        "# Performance and mobile",
+        "The Tasks board handles large batches of task updates with less overhead and sends fewer requests for task history paging, parent task reads, and board polling, making list loading and switching smoother.",
+        "On supported Paseo clients, the mobile Tasks board extends to the bottom edge so Android no longer shows a blank strip at the bottom. List end padding, new-task prompts, and the scroll-to-bottom button respect the system safe area, and task detail sheets on Android fit the available height.",
+        "Add Paseo 0.22 compatibility, fixing daemon connections and agent workflows so agent lists, subscription and detached status, archive and delete notices, and sandbox paths display correctly.",
+        "# Files and previews",
+        "On supported desktop clients, file and web links in chat open beside the conversation so you can view code, web pages, Markdown, or PDF without leaving the thread. File hover cards can also open files in a local app.",
+        "HTML and SVG preview directly in chat with a toggle between source and rendered view. HTML previews work on phones too, and Codex visualizations appear as HTML file cards.",
+        "Workspace file panels add Markdown, image, and text previews, so HTML, Markdown, images, PDF, and common text or code files open inside Paseo. Text previews switch back to source and include Mermaid diagrams, JSON trees, and CSV/TSV tables.",
+        "Supported clients can preview PDF files directly. PDF preview is not available in the Android native app.",
+        "File names and partial paths resolve to matching workspace files, including in multi-repo workspaces.",
+        "Remote HTML links preview on the task's host, and the sidebar also previews remote code files and images. Sidebar file previews now open in a draggable bottom drawer that closes with Esc or Backspace.",
+        "Uploaded images now preview in prompts and task details.",
+        "Built-in icons are included for popular websites, coding tools, and agent sites, so links still show icons offline or when a site has no favicon.",
+        "# Tasks",
+        "Tasks that Paseo counts as waiting—on a background command, a provider subagent, or another agent—stay in Running with the waiting target shown at the bottom of the card. Failed parents also stay in Running while their subtasks are still active.",
+        "Provider subagents now support Keep unread, Archive, and Unarchive across desktop, mobile, task details, and context menus.",
+        "Label additions, renames, and removals update live. Cards and filters share a single label name, and filters hold across case changes and list refreshes.",
+        "Tasks and provider subagents that share an ID across hosts stay separate instead of crossing into another host. Task details and question dialogs also show the host first.",
+        "Failed workspace pages and subscriptions retry automatically so tasks are not dropped, including on older Paseo versions.",
+        "Double-click or double-tap empty space in a lane to fold it, and clear filters from the sidebar overview. Long checklists and subtasks scroll inside the card with an edge fade, and long titles and title popovers scroll too.",
+        "# Chat and timeline",
+        "Failed file, shell, search, fetch, and MCP calls fold into the work card with a failure count. Open the card to view details filtered straight to the failures.",
+        "Feishu bridge messages show the phase tag as a status chip, collapse bridge rules and context in user messages, and turn single-choice decision cards into selectable rows that prefill the composer (or copy if no composer is available) across replies from every provider.",
+        "Wide tables wrap to fit the screen and show a right-edge shadow when they still overflow. Explicit HTML line breaks inside table cells render properly, and redundant parenthesized link destinations are hidden.",
+        "Preview text now scales by percentage, matching the conversation font sizes by default. Adjust it from the toolbar, keyboard shortcuts, or a pinch; devices on the same host share the zoom level.",
+        "Timeline tool cards keep only Copy and Translate buttons; additional copy actions remain in the row menu and details toolbar. Notices, notifications, and system cards render as flat status rows without a card surface, while notices on touch screens keep their translate button.",
+        "Answered AskUserQuestion calls from Claude now render as question cards. On phones, question paging uses segmented tabs with the duplicate pager removed.",
+        "Thanks to external contributors: (#127 BY @alfred0zhu), (#128 BY @lamlamtechnology, @lamzy002)."
+      ],
+      "markdown": {
+        "zh": "### 性能与移动端\n\n- 看板批量处理任务更新时开销更低，历史任务分页、父任务读取和看板轮询发出的请求也更少，列表加载和切换更顺畅。\n- 在支持的 Paseo 客户端上，移动端任务看板铺满屏幕底部，Android 不再留出底部空白条；列表末尾、新任务提示和回到最新按钮会按系统安全区留白，Android 上的任务详情浮层也按实际可用高度适配。\n- 适配 Paseo 0.22：修复 0.22 daemon 连接和 Agent 工作流，让 Agent 列表、订阅与独立任务状态、归档与删除通知以及沙箱路径正常显示。\n\n### 文件与预览\n\n- 在支持的桌面客户端上，聊天里的文件链接和网页链接可在对话右侧打开，查看代码、网页、Markdown 或 PDF 时不用离开对话；文件悬浮卡片也支持用本地应用打开。\n- HTML 和 SVG 可在对话内预览并切换源码与渲染效果，手机端也支持 HTML 预览；Codex 生成的可视化内容会显示为 HTML 文件卡片。\n- 工作区文件面板新增 Markdown、图片和文本预览；HTML、Markdown、图片、PDF 及常见文本和代码文件现在都能在 Paseo 内打开。文本预览可切回源代码，并支持 Mermaid 图表、JSON 树和 CSV/TSV 表格视图。\n- 支持的客户端可直接预览 PDF 文件。Android 原生端暂不支持 PDF 预览。\n- 消息里只写文件名或部分路径时，会在工作区中自动查找对应文件，多个仓库并列的工作区同样适用。\n- 远程主机上的 HTML 链接会在任务所在主机上预览，侧边栏也能查看远程代码文件和图片。侧边栏文件预览改为可拖动的底部抽屉，按 Esc 或 Backspace 即可返回。\n- 上传的图片现可在提示词和任务详情中预览。\n- 内置常用网站、开发工具和 Agent 站点的链接图标，离线或站点未提供图标时也能正常显示。\n\n### 任务看板\n\n- Paseo 判定为等待中的任务（如等待后台命令、provider 子任务或其他 Agent）会留在「运行中」泳道，并在卡片底部标出等待内容；仍有子任务在运行的失败父任务也会留在「运行中」。\n- provider 子任务现支持保留未读、归档和取消归档，桌面端、手机端、任务详情和右键菜单都能操作。\n- 标签的新增、改名和删除会实时同步，卡片和筛选统一使用同一个名称，筛选也不会因为大小写变化或列表刷新而失效。\n- 不同主机上 ID 相同的任务和 provider 子任务会分开显示和操作，不会串到另一台主机；任务详情和问题弹窗也会优先标出所属主机。\n- 工作区列表或订阅读取失败后会自动重试，避免漏掉任务，旧版 Paseo 上也生效。\n- 双击或双点泳道空白处可折叠泳道，侧栏概览可一键清除筛选。过长的待办和子任务改为在卡片内滚动并在边缘渐隐提示可滚动，长标题和卡片标题气泡也支持滚动查看。\n\n### 对话与时间线\n\n- 失败的文件、命令、搜索、网络和 MCP 调用会折叠进「工作过程」卡片并显示失败数量；点开后可直接筛选出失败项。\n- 飞书桥接消息会把阶段标签显示为状态标签，折叠用户消息中的桥接规则和上下文；单选决策卡片支持直接点选预填到输入框（没有输入框时改为复制），各 provider 的回复都适用。\n- 宽表格会先换行适配屏幕，超出宽度时右侧显示阴影提示可横向滚动；单元格里的显式 HTML 换行会正常渲染，链接后重复的括号目标也会隐藏。\n- 详情预览文字改为按比例缩放，默认跟随对话字号，可通过工具栏、快捷键或双指捏合调整；同一主机下的设备共用缩放比例。\n- 时间线工具卡片精简为只保留复制和翻译按钮（其他复制操作仍在行菜单和详情工具栏里）。提示、通知和系统卡片改为无背景的状态行，触屏上的通知仍保留翻译按钮。\n- Claude 已作答的 AskUserQuestion 现在会显示为问题卡片；手机端问题分页改为分段标签，去掉了重复分页。\n\n感谢外部贡献者：[#127](https://github.com/RoundRedDot/better-paseo/pull/127) BY [@alfred0zhu](https://github.com/alfred0zhu)，[#128](https://github.com/RoundRedDot/better-paseo/pull/128) BY [@lamlamtechnology](https://github.com/lamlamtechnology), [@lamzy002](https://github.com/lamzy002)。",
+        "en": "### Performance and mobile\n\n- The Tasks board handles large batches of task updates with less overhead and sends fewer requests for task history paging, parent task reads, and board polling, making list loading and switching smoother.\n- On supported Paseo clients, the mobile Tasks board extends to the bottom edge so Android no longer shows a blank strip at the bottom. List end padding, new-task prompts, and the scroll-to-bottom button respect the system safe area, and task detail sheets on Android fit the available height.\n- Add Paseo 0.22 compatibility, fixing daemon connections and agent workflows so agent lists, subscription and detached status, archive and delete notices, and sandbox paths display correctly.\n\n### Files and previews\n\n- On supported desktop clients, file and web links in chat open beside the conversation so you can view code, web pages, Markdown, or PDF without leaving the thread. File hover cards can also open files in a local app.\n- HTML and SVG preview directly in chat with a toggle between source and rendered view. HTML previews work on phones too, and Codex visualizations appear as HTML file cards.\n- Workspace file panels add Markdown, image, and text previews, so HTML, Markdown, images, PDF, and common text or code files open inside Paseo. Text previews switch back to source and include Mermaid diagrams, JSON trees, and CSV/TSV tables.\n- Supported clients can preview PDF files directly. PDF preview is not available in the Android native app.\n- File names and partial paths resolve to matching workspace files, including in multi-repo workspaces.\n- Remote HTML links preview on the task's host, and the sidebar also previews remote code files and images. Sidebar file previews now open in a draggable bottom drawer that closes with Esc or Backspace.\n- Uploaded images now preview in prompts and task details.\n- Built-in icons are included for popular websites, coding tools, and agent sites, so links still show icons offline or when a site has no favicon.\n\n### Tasks\n\n- Tasks that Paseo counts as waiting—on a background command, a provider subagent, or another agent—stay in Running with the waiting target shown at the bottom of the card. Failed parents also stay in Running while their subtasks are still active.\n- Provider subagents now support Keep unread, Archive, and Unarchive across desktop, mobile, task details, and context menus.\n- Label additions, renames, and removals update live. Cards and filters share a single label name, and filters hold across case changes and list refreshes.\n- Tasks and provider subagents that share an ID across hosts stay separate instead of crossing into another host. Task details and question dialogs also show the host first.\n- Failed workspace pages and subscriptions retry automatically so tasks are not dropped, including on older Paseo versions.\n- Double-click or double-tap empty space in a lane to fold it, and clear filters from the sidebar overview. Long checklists and subtasks scroll inside the card with an edge fade, and long titles and title popovers scroll too.\n\n### Chat and timeline\n\n- Failed file, shell, search, fetch, and MCP calls fold into the work card with a failure count. Open the card to view details filtered straight to the failures.\n- Feishu bridge messages show the phase tag as a status chip, collapse bridge rules and context in user messages, and turn single-choice decision cards into selectable rows that prefill the composer (or copy if no composer is available) across replies from every provider.\n- Wide tables wrap to fit the screen and show a right-edge shadow when they still overflow. Explicit HTML line breaks inside table cells render properly, and redundant parenthesized link destinations are hidden.\n- Preview text now scales by percentage, matching the conversation font sizes by default. Adjust it from the toolbar, keyboard shortcuts, or a pinch; devices on the same host share the zoom level.\n- Timeline tool cards keep only Copy and Translate buttons; additional copy actions remain in the row menu and details toolbar. Notices, notifications, and system cards render as flat status rows without a card surface, while notices on touch screens keep their translate button.\n- Answered AskUserQuestion calls from Claude now render as question cards. On phones, question paging uses segmented tabs with the duplicate pager removed.\n\nThanks to external contributors: [#127](https://github.com/RoundRedDot/better-paseo/pull/127) BY [@alfred0zhu](https://github.com/alfred0zhu), [#128](https://github.com/RoundRedDot/better-paseo/pull/128) BY [@lamlamtechnology](https://github.com/lamlamtechnology), [@lamzy002](https://github.com/lamzy002)."
+      }
+    }
+  ]
+}
