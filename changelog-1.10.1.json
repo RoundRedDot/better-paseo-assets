@@ -1,0 +1,48 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.10.1",
+      "build": 202612232245,
+      "zh": [
+        "# 性能与文件预览",
+        "优化 Codex 图片读取，减少重复扫描，加快多图预览。",
+        "文件详情面板支持源代码语法高亮。",
+        "Markdown 文件链接支持直接跳转到指定章节。",
+        "在远程主机上打开文件或所在文件夹时，增加操作反馈。",
+        "# Tasks 看板",
+        "远程任务详情支持消息翻译，在完整对话中点击文件链接即可预览。",
+        "自动生成标题和翻译任务现在在后台运行，减少对当前工作的干扰。 (#146 BY @sobamemil)",
+        "修复工作区提前归档导致自动生成的标题丢失的问题。 (#143 BY @penradioGables)",
+        "# 聊天与 Markdown",
+        "飞书消息中的 @ 提及支持显示用户头像。",
+        "网页链接统一显示外链标识，优化网站图标加载，修复带链接的图片重复生成链接的问题。",
+        "标准工作过程支持合并多文件编辑记录，所有服务商均支持显示浏览器操作完成提示。",
+        "切换服务商后，历史回复仍可查看原有的回合详情。",
+        "支持将 OpenUI 和 A2UI 交互式回复交给对应插件渲染。 (#136 BY @lgulich)",
+        "修复同时使用多个插件时，回复底部出现多余空白的问题。 (#144 BY @SummerRiversound)"
+      ],
+      "en": [
+        "# Performance & File Previews",
+        "Reduced repeated image scans in Codex conversations for faster multi-image previews.",
+        "Added syntax highlighting to source file previews in the details panel.",
+        "Markdown file links now jump directly to the specified heading.",
+        "Added feedback when opening files or containing folders on a remote host.",
+        "# Tasks",
+        "Remote task details now support message translation and file previews from conversation links.",
+        "Automatic title generation and translation helpers now run in the background. (#146 BY @sobamemil)",
+        "Fixed automatically generated titles being lost when a workspace was archived during generation. (#143 BY @penradioGables)",
+        "# Chat & Markdown",
+        "Feishu @mentions now display user avatars.",
+        "Added external link indicators to web links, improved favicon loading, and fixed duplicate links on linked images.",
+        "Standard work steps now group multi-file edits. Browser completion notices work across all providers.",
+        "Turn details remain accessible on earlier replies after switching providers.",
+        "OpenUI and A2UI replies can now be rendered by their respective interactive UI plugins. (#136 BY @lgulich)",
+        "Fixed excess space below replies when multiple plugins contribute to the chat footer. (#144 BY @SummerRiversound)"
+      ],
+      "markdown": {
+        "zh": "### 性能与文件预览\n\n- 优化 Codex 图片读取，减少重复扫描，加快多图预览。\n- 文件详情面板支持源代码语法高亮。\n- Markdown 文件链接支持直接跳转到指定章节。\n- 在远程主机上打开文件或所在文件夹时，增加操作反馈。\n\n### Tasks 看板\n\n- 远程任务详情支持消息翻译，在完整对话中点击文件链接即可预览。\n- 自动生成标题和翻译任务现在在后台运行，减少对当前工作的干扰。 ([#146](https://github.com/RoundRedDot/better-paseo/pull/146) BY [@sobamemil](https://github.com/sobamemil))\n- 修复工作区提前归档导致自动生成的标题丢失的问题。 ([#143](https://github.com/RoundRedDot/better-paseo/issues/143) BY [@penradioGables](https://github.com/penradioGables))\n\n### 聊天与 Markdown\n\n- 飞书消息中的 @ 提及支持显示用户头像。\n- 网页链接统一显示外链标识，优化网站图标加载，修复带链接的图片重复生成链接的问题。\n- 标准工作过程支持合并多文件编辑记录，所有服务商均支持显示浏览器操作完成提示。\n- 切换服务商后，历史回复仍可查看原有的回合详情。\n- 支持将 OpenUI 和 A2UI 交互式回复交给对应插件渲染。 ([#136](https://github.com/RoundRedDot/better-paseo/pull/136) BY [@lgulich](https://github.com/lgulich))\n- 修复同时使用多个插件时，回复底部出现多余空白的问题。 ([#144](https://github.com/RoundRedDot/better-paseo/pull/144) BY [@SummerRiversound](https://github.com/SummerRiversound))",
+        "en": "### Performance & File Previews\n\n- Reduced repeated image scans in Codex conversations for faster multi-image previews.\n- Added syntax highlighting to source file previews in the details panel.\n- Markdown file links now jump directly to the specified heading.\n- Added feedback when opening files or containing folders on a remote host.\n\n### Tasks\n\n- Remote task details now support message translation and file previews from conversation links.\n- Automatic title generation and translation helpers now run in the background. ([#146](https://github.com/RoundRedDot/better-paseo/pull/146) BY [@sobamemil](https://github.com/sobamemil))\n- Fixed automatically generated titles being lost when a workspace was archived during generation. ([#143](https://github.com/RoundRedDot/better-paseo/issues/143) BY [@penradioGables](https://github.com/penradioGables))\n\n### Chat & Markdown\n\n- Feishu @mentions now display user avatars.\n- Added external link indicators to web links, improved favicon loading, and fixed duplicate links on linked images.\n- Standard work steps now group multi-file edits. Browser completion notices work across all providers.\n- Turn details remain accessible on earlier replies after switching providers.\n- OpenUI and A2UI replies can now be rendered by their respective interactive UI plugins. ([#136](https://github.com/RoundRedDot/better-paseo/pull/136) BY [@lgulich](https://github.com/lgulich))\n- Fixed excess space below replies when multiple plugins contribute to the chat footer. ([#144](https://github.com/RoundRedDot/better-paseo/pull/144) BY [@SummerRiversound](https://github.com/SummerRiversound))"
+      }
+    }
+  ]
+}
