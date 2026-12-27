@@ -1,0 +1,48 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.11.0",
+      "build": 202612271659,
+      "zh": [
+        "# 升级前请注意",
+        "Better Paseo 1.11.0 需要 Paseo 0.20.0 或更高版本。若客户端或守护进程版本较低，请先升级。已有的任务看板偏好会在首次使用时自动导入。",
+        "# 任务看板",
+        "桌面、网页、手机和平板都能在任务详情中打开完整对话，用 Paseo 输入框直接回复。打开对话可能会将任务标为已读。",
+        "「查看完整对话」移到了详情工具栏的「打开」旁边，两个按钮的边框样式现在一致。对话标题栏也加上了「打开对话」文字。",
+        "在桌面和网页的任务侧栏中，可以引用整条回复或选中文字添加到对话。按 O 可在标签页中打开当前对话。",
+        "可按设备开启「自动折叠空泳道」，默认关闭。有任务进入时，泳道会自动展开。手动展开后，若 5 秒内仍为空，泳道会再次折叠。",
+        "在手机和平板上，点按任务卡片打开的底部弹层默认展开到最大高度并覆盖工具栏。点按标题栏的关闭按钮或面板外的遮罩即可关闭。",
+        "修复了 iOS 任务对话预览中输入框下方留白过大的问题。",
+        "窄卡片上的权限请求路径再长，也能看清待处理请求数。手机端卡片操作按钮的边框也更细了。",
+        "# 消息与文件",
+        "悬停或点按带头像的飞书 @ 提及，即可查看联系人卡片并在飞书中打开聊天。头像和资料由任务所在主机加载。",
+        "回看 Codex 异步提问时，可以同时看到原始选项和已提交的答案。",
+        "Agent 状态通知和回复预览的原文与渲染视图现在可以分别切换翻译。",
+        "修复了 Markdown 中本地绝对路径前的不可见字符导致路径无法识别的问题。",
+        "调整了 Android 上行内链接图标与文字的间距，并新增阿里云帮助中心图标。"
+      ],
+      "en": [
+        "# Before you update",
+        "Better Paseo 1.11.0 requires Paseo 0.20.0 or later. Update your app and daemon first if either is older. Existing Tasks board preferences are imported on first use.",
+        "# Tasks",
+        "Open a full conversation in task details and reply with the Paseo composer on desktop, web, phones and tablets. Opening the conversation may mark the task as read.",
+        "View full conversation now sits beside Open in the details toolbar. Both buttons have matching borders, and the chat header now labels the Open conversation button.",
+        "In the desktop and web Tasks sidebar, quote a reply or add selected text to the conversation. Press O to open the conversation in a tab.",
+        "Auto-collapse empty lanes is off by default and can be enabled per device. Lanes reopen when a task arrives. If you reopen an empty lane manually, it collapses again after 5 seconds unless a task arrives.",
+        "On phones and tablets that show task details in a bottom sheet, tapping a card opens the sheet at full height over the toolbar. Tap the close button in the header or the shaded area outside the sheet to dismiss it.",
+        "Removed extra space below the composer in iOS task conversation previews.",
+        "Narrow cards keep the pending request count visible even when permission requests contain long paths. Card action buttons on phones also have thinner borders.",
+        "# Messages and files",
+        "Hover over or tap a Feishu @mention with an avatar to see a contact card and open the chat in Feishu. The task host supplies the avatar and profile.",
+        "Review the original options alongside submitted answers to Codex async questions.",
+        "Toggle translation independently in the raw and rendered views of agent status notifications and reply previews.",
+        "Fixed an issue where invisible characters before an absolute local path prevented Markdown from recognizing it.",
+        "Improved spacing between inline link icons and text on Android and added an icon for the Alibaba Cloud Help Center."
+      ],
+      "markdown": {
+        "zh": "### 升级前请注意\n\n- Better Paseo 1.11.0 需要 Paseo 0.20.0 或更高版本。若客户端或守护进程版本较低，请先升级。已有的任务看板偏好会在首次使用时自动导入。\n\n### 任务看板\n\n- 桌面、网页、手机和平板都能在任务详情中打开完整对话，用 Paseo 输入框直接回复。打开对话可能会将任务标为已读。\n- 「查看完整对话」移到了详情工具栏的「打开」旁边，两个按钮的边框样式现在一致。对话标题栏也加上了「打开对话」文字。\n- 在桌面和网页的任务侧栏中，可以引用整条回复或选中文字添加到对话。按 O 可在标签页中打开当前对话。\n- 可按设备开启「自动折叠空泳道」，默认关闭。有任务进入时，泳道会自动展开。手动展开后，若 5 秒内仍为空，泳道会再次折叠。\n- 在手机和平板上，点按任务卡片打开的底部弹层默认展开到最大高度并覆盖工具栏。点按标题栏的关闭按钮或面板外的遮罩即可关闭。\n- 修复了 iOS 任务对话预览中输入框下方留白过大的问题。\n- 窄卡片上的权限请求路径再长，也能看清待处理请求数。手机端卡片操作按钮的边框也更细了。\n\n### 消息与文件\n\n- 悬停或点按带头像的飞书 @ 提及，即可查看联系人卡片并在飞书中打开聊天。头像和资料由任务所在主机加载。\n- 回看 Codex 异步提问时，可以同时看到原始选项和已提交的答案。\n- Agent 状态通知和回复预览的原文与渲染视图现在可以分别切换翻译。\n- 修复了 Markdown 中本地绝对路径前的不可见字符导致路径无法识别的问题。\n- 调整了 Android 上行内链接图标与文字的间距，并新增阿里云帮助中心图标。",
+        "en": "### Before you update\n\n- Better Paseo 1.11.0 requires Paseo 0.20.0 or later. Update your app and daemon first if either is older. Existing Tasks board preferences are imported on first use.\n\n### Tasks\n\n- Open a full conversation in task details and reply with the Paseo composer on desktop, web, phones and tablets. Opening the conversation may mark the task as read.\n- View full conversation now sits beside Open in the details toolbar. Both buttons have matching borders, and the chat header now labels the Open conversation button.\n- In the desktop and web Tasks sidebar, quote a reply or add selected text to the conversation. Press O to open the conversation in a tab.\n- Auto-collapse empty lanes is off by default and can be enabled per device. Lanes reopen when a task arrives. If you reopen an empty lane manually, it collapses again after 5 seconds unless a task arrives.\n- On phones and tablets that show task details in a bottom sheet, tapping a card opens the sheet at full height over the toolbar. Tap the close button in the header or the shaded area outside the sheet to dismiss it.\n- Removed extra space below the composer in iOS task conversation previews.\n- Narrow cards keep the pending request count visible even when permission requests contain long paths. Card action buttons on phones also have thinner borders.\n\n### Messages and files\n\n- Hover over or tap a Feishu @mention with an avatar to see a contact card and open the chat in Feishu. The task host supplies the avatar and profile.\n- Review the original options alongside submitted answers to Codex async questions.\n- Toggle translation independently in the raw and rendered views of agent status notifications and reply previews.\n- Fixed an issue where invisible characters before an absolute local path prevented Markdown from recognizing it.\n- Improved spacing between inline link icons and text on Android and added an icon for the Alibaba Cloud Help Center."
+      }
+    }
+  ]
+}
