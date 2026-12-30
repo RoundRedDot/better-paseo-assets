@@ -1,0 +1,213 @@
+{
+  "versionNotes": [
+    {
+      "version": "1.12.0",
+      "build": 202612302137,
+      "markdown": {
+        "zh": "在 Android 和 iOS 上，向上翻看长对话、向下回到最新消息，或上下滑动任务看板时，卡顿和内容跳动都更少了。\n\n- **性能优化** · 模拟 iOS 滚动时，设置读取调用减少 91.7%。在 500 张卡片的看板基准测试中，按标题筛选的计算耗时降低 32.8%。\n- 新增繁体中文、日语和韩语界面，可跟随 Paseo 或单独设置。\n- 可直接在看板上停止远程任务。共享看板会随权限变化更新，修复了已删除的卡片仍然显示、现有卡片意外消失的问题。\n- 桌面端侧栏可以拉得更宽，分屏引用只会进入当前对话。Paseo 0.23 支持在主对话右侧打开网页。\n- Antigravity 额度耗尽的任务会进入「待查看」。简洁模式也会显示问题，可以拖动调整回答框的高度。\n- 桌面看板的更新提醒可打开图文详情。\n\n### 链接与快捷键修复\n\n- 在手机上长按回复中的网页链接即可复制地址。 ([#153](https://github.com/RoundRedDot/better-paseo/pull/153) BY [@bowenshi-ai](https://github.com/bowenshi-ai))\n- 点击远程主机上的图片路径，可直接在客户端预览。 ([#156](https://github.com/RoundRedDot/better-paseo/pull/156) BY [@yJader](https://github.com/yJader))\n- 工作区视频链接可在 Paseo 文件面板中打开。 ([#157](https://github.com/RoundRedDot/better-paseo/pull/157) BY [@cmjang](https://github.com/cmjang))\n- 修复了 Markdown 链接和引用定义分处不同段落时无法打开的问题。 ([#155](https://github.com/RoundRedDot/better-paseo/pull/155) BY [@akashiceth](https://github.com/akashiceth))\n- 关闭「区块详情」后，文件链接会交给系统默认应用打开。 ([#161](https://github.com/RoundRedDot/better-paseo/pull/161) BY [@LeaWron](https://github.com/LeaWron))\n- 在聊天输入框或控件中操作时，不再误触看板快捷键。 ([#165](https://github.com/RoundRedDot/better-paseo/pull/165) BY [@lawzava](https://github.com/lawzava))",
+        "en": "Reduced stutter on Android and iOS when scrolling up through long chats, back down to the latest message or through task lanes.\n\n- **Performance** · Simulated iOS scrolling triggered 91.7% fewer settings reads. In a 500-card board benchmark, title filtering took 32.8% less computation time.\n- Choose Traditional Chinese, Japanese or Korean, or follow Paseo’s language.\n- Stop remote tasks from the board. Shared boards now track permission changes and handle stale or disappearing cards more reliably.\n- Desktop sidebars can open wider. Quotes stay in the current pane, and Paseo 0.23 opens web links beside the main chat.\n- Antigravity quota failures move to Review. Questions remain visible in compact mode, and multiline answer fields can be resized.\n- Open illustrated release notes from desktop board notifications.\n\n### Link and shortcut fixes\n\n- Long-press a web link in a reply on mobile to copy its address. ([#153](https://github.com/RoundRedDot/better-paseo/pull/153) BY [@bowenshi-ai](https://github.com/bowenshi-ai))\n- Select an image path on a remote host to preview it in the client. ([#156](https://github.com/RoundRedDot/better-paseo/pull/156) BY [@yJader](https://github.com/yJader))\n- Workspace video links open in Paseo’s file panel. ([#157](https://github.com/RoundRedDot/better-paseo/pull/157) BY [@cmjang](https://github.com/cmjang))\n- Markdown reference links now work when the definition is in a different block. ([#155](https://github.com/RoundRedDot/better-paseo/pull/155) BY [@akashiceth](https://github.com/akashiceth))\n- With block details off, file links open in the system’s default app. ([#161](https://github.com/RoundRedDot/better-paseo/pull/161) BY [@LeaWron](https://github.com/LeaWron))\n- Board shortcuts no longer fire while a chat control or input has focus. ([#165](https://github.com/RoundRedDot/better-paseo/pull/165) BY [@lawzava](https://github.com/lawzava))"
+      },
+      "details": {
+        "summary": {
+          "zh": "手机上滚动长对话和任务看板更流畅。新增繁体中文、日语和韩语界面，还能直接在看板上停止远程任务。",
+          "en": "Scroll through long chats and task lanes more smoothly on mobile. Switch to Traditional Chinese, Japanese or Korean, and stop remote tasks from the board."
+        },
+        "subtitle": {
+          "zh": "需要 Paseo 客户端和守护进程 0.20.0 或更高版本",
+          "en": "Requires Paseo app and daemon 0.20.0 or later"
+        },
+        "sections": [
+          {
+            "title": {
+              "zh": "减少手机上下滚动时的卡顿和跳动",
+              "en": "Smoother scrolling in both directions on mobile"
+            },
+            "body": {
+              "zh": "在 Android 和 iOS 上，向上翻看长对话，再向下回到最新消息时，插件会复用已经排版的文字和代码，减少重复加载历史记录。工具调用和待办列表滚出屏幕后，附近的行距也更稳定，回滚时内容不容易突然跳动。\n\n上下滑动任务泳道时，「回到底部」按钮的显隐不再触发整列卡片重绘。在卡片内来回滚动待办列表时，也减少了不必要的刷新。\n\n在模拟 iOS 对话列表连续滚动 12 行的测试中，设置读取调用从 24 次降至 2 次，减少 91.7%。",
+              "en": "On Android and iOS, scrolling up through a long chat and back down to the latest message reuses text and code layout and avoids redundant history requests. Spacing stays more stable as tool calls and checklists leave the screen, reducing jumps when you scroll back.\n\nShowing or hiding the jump-to-bottom button no longer redraws every card in a lane. Scrolling back and forth through a checklist inside a card also triggers fewer redraws.\n\nIn a simulated iOS chat list, scrolling 12 rows triggered 2 settings reads instead of 24, a 91.7% reduction."
+            },
+            "images": [],
+            "caption": {
+              "zh": "这项测试统计插件调用次数，未测量真机帧率。",
+              "en": "This test counted plugin calls. It did not measure frame rates on a device."
+            }
+          },
+          {
+            "title": {
+              "zh": "加快看板筛选，减少重复加载",
+              "en": "Faster board filtering and fewer redundant requests"
+            },
+            "body": {
+              "zh": "看板会复用未变化的筛选结果。子任务列表首次加载后，后续更新在后台进行。\n\n在 500 张卡片的看板上，每轮按标题筛选 200 次。预热后测量 11 轮，每轮计算耗时的中位数从 19.42 ms 降至 13.05 ms，降低 32.8%。\n\n打开多图对话时，图片会分批加载。切换预览后，排队中已不需要的图片请求会被取消。",
+              "en": "The board reuses unchanged filter results. After the first load, the subtask list refreshes in the background.\n\nOn a 500-card board, each run filtered by title 200 times. Across 11 runs after warm-up, median computation time per run fell from 19.42 ms to 13.05 ms, down 32.8%.\n\nImages load in batches. Switching previews cancels queued requests for images you no longer need."
+            },
+            "images": [],
+            "caption": {
+              "zh": "计时只包含筛选计算，不包含网络请求和页面绘制。",
+              "en": "The benchmark timed filtering alone, excluding network requests and rendering."
+            }
+          },
+          {
+            "title": {
+              "zh": "用熟悉的语言查看任务",
+              "en": "Choose your interface language"
+            },
+            "body": {
+              "zh": "Better Paseo 新增繁体中文、日语和韩语。打开插件设置里的「语言」，可以保留「跟随 Paseo」，也可以只为插件选择一种语言。",
+              "en": "Better Paseo now supports Traditional Chinese, Japanese and Korean. In the plugin’s Language settings, keep Follow Paseo or choose a language just for the plugin."
+            },
+            "images": [
+              {
+                "file": "release-112-language.png",
+                "width": 736,
+                "height": 626,
+                "alt": {
+                  "zh": "菜单同时显示语言的原名和当前界面语言下的名称。",
+                  "en": "The menu shows language names in their native form and in your current language."
+                }
+              }
+            ],
+            "caption": {
+              "zh": "菜单同时显示语言的原名和当前界面语言下的名称。",
+              "en": "The menu shows language names in their native form and in your current language."
+            }
+          },
+          {
+            "title": {
+              "zh": "直接在看板上处理远程任务",
+              "en": "Manage remote tasks from the board"
+            },
+            "body": {
+              "zh": "在卡片菜单中点「打开」就能查看在线的远程任务。主机支持且你有权限时，还可以从卡片或详情里停止当前任务，不影响子任务。\n\n重命名、自动生成标题和标记已读等操作会发往任务所在的主机。即使不同主机上有相同的任务 ID，操作也会区分主机。",
+              "en": "Choose Open from the card menu to view an online remote task. If the host supports it and you have permission, you can stop the current task from its card or details without stopping its subtasks.\n\nRenaming, generating titles and marking tasks as read go to the host running the task, even when another host has a task with the same ID."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "共享看板跟随权限和连接状态更新",
+              "en": "Shared boards respond to access and connection changes"
+            },
+            "body": {
+              "zh": "协作者可以在授权范围内归档任务、回应权限请求。工作区权限变化或主机重连后，看板会重新核对可见的任务和可用操作。离线时，当前会话已获授权的卡片可保留为只读。\n\n修复了任务删除后卡片仍留在看板上，以及消息顺序错乱时卡片被误移除的问题。历史记录加载失败时，卡片也能保留刚收到的回复。\n\n使用多个 Claude 或 Codex 账号时，插件会分别读取各账号的配置，切换账号后重新获取任务状态。",
+              "en": "Collaborators can archive tasks and respond to permission requests within their access scope. The board rechecks visible tasks and actions when workspace permissions change or a host reconnects. Previously authorized cards can remain read-only while offline.\n\nFixed stale cards after deletion and cards disappearing when updates arrive out of order. If history fails to load, cards retain replies that just arrived.\n\nWhen you use multiple Claude or Codex accounts, the plugin reads each account’s settings separately and refreshes task state when you switch accounts."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "在宽侧栏里查看大纲和引用回复",
+              "en": "Use the outline and quote replies in a wider sidebar"
+            },
+            "body": {
+              "zh": "桌面端任务详情侧栏最宽可拉到 1200 像素，对话里的详情面板最宽可占窗口的 75%。拉宽任务侧栏后，对话大纲会重新显示，输入框保持居中，弹窗也会随侧栏变宽。\n\n分屏时，选中文字并点击「添加到对话」，引用只会进入当前面板的输入框。即使当前面板只读或还在加载，引用也不会跑到另一段对话里。",
+              "en": "On desktop, widen the task sidebar to 1,200 pixels or the chat details panel to 75% of the window. Wide task sidebars show the conversation outline again, keep the composer centered and give pop-ups more room.\n\nIn split view, Add to chat sends selected text only to the current pane’s composer. If that pane is read-only or still loading, the quote won’t go to another conversation."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "边看对话，边查网页",
+              "en": "Read a page alongside your chat"
+            },
+            "body": {
+              "zh": "在 Paseo 0.23 桌面端的主对话里点击网页链接，网页会在右侧浏览器打开，原对话留在左侧。任务侧栏里的网页链接仍在外部打开。\n\n在触屏设备上，点按已加载的 Codex 图片缩略图即可放大查看。",
+              "en": "In the main chat on Paseo 0.23 desktop, open a web link in the browser on the right while keeping the conversation on the left. Links in the task sidebar still open externally.\n\nOn touchscreens, tap a loaded Codex thumbnail to see the full image."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "看清额度限制，及时回答问题",
+              "en": "Spot quota limits and answer questions"
+            },
+            "body": {
+              "zh": "Antigravity 因额度不足而停止时，任务会进入「待查看」。看板会区分个人额度耗尽和第三方模型用量触顶，并显示报错中提供的重置时间。下一轮成功后，旧提示会清除。\n\n即使把「工作过程」设为「简洁」，也能看到 Antigravity 等你回答的问题。多个问题接连出现时，看板会为每个问题匹配对应的上下文。\n\n回答弹窗用浅色区分提示文字和已输入的答案。写长答案时，可以拖动多行输入框右下角，把输入框拉高。",
+              "en": "When Antigravity stops because of a quota limit, the task moves to Review. The board distinguishes personal quotas from third-party model limits and shows reset information when available. The warning clears after the next successful turn.\n\nAntigravity questions stay visible even in the most compact work view. When several questions arrive in succession, the board matches each one with its own context.\n\nPlaceholder text now looks distinct from your answer. Drag the lower-right corner of a multiline field to make room for a longer reply."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "在看板里看更新截图",
+              "en": "Preview updates from the board"
+            },
+            "body": {
+              "zh": "开启自动检查更新后，桌面端看板的所有者会在右下角看到插件市场已审核的新版本摘要。点「查看详情」可以阅读图文说明，点击截图可放大。",
+              "en": "With automatic update checks enabled, board owners on desktop see a summary in the lower right when the marketplace approves a new version. Select View details to read the notes and open any screenshot for a closer look."
+            },
+            "images": [
+              {
+                "file": "release-112-notice.png",
+                "width": 832,
+                "height": 430,
+                "alt": {
+                  "zh": "提醒只展示更新内容，不会自动安装。",
+                  "en": "The notice previews changes without installing the update."
+                }
+              }
+            ],
+            "caption": {
+              "zh": "提醒只展示更新内容，不会自动安装。",
+              "en": "The notice previews changes without installing the update."
+            }
+          },
+          {
+            "title": {
+              "zh": "对话排版与客户端兼容性修复",
+              "en": "Chat layout and client compatibility fixes"
+            },
+            "body": {
+              "zh": "修复了最后一条工具调用与对话底部操作栏重叠，以及部分待办行互相遮挡的问题。\n\n在缺少本地偏好存储组件的客户端上，看板可以用默认设置打开。已有存储读取失败时，仍会提示错误。",
+              "en": "Fixed cases where the last tool call overlapped the chat footer or checklist rows overlapped each other.\n\nOn clients without the local preferences storage module, the board can open with default settings. Errors reading existing storage are still reported."
+            },
+            "images": []
+          },
+          {
+            "title": {
+              "zh": "链接与快捷键修复",
+              "en": "Link and shortcut fixes"
+            },
+            "body": {
+              "zh": "• 在手机上长按回复中的网页链接即可复制地址。 (#153 BY @bowenshi-ai)\n\n• 点击远程主机上的图片路径，可直接在客户端预览。 (#156 BY @yJader)\n\n• 工作区视频链接可在 Paseo 文件面板中打开。 (#157 BY @cmjang)\n\n• 修复了 Markdown 链接和引用定义分处不同段落时无法打开的问题。 (#155 BY @akashiceth)\n\n• 关闭「区块详情」后，文件链接会交给系统默认应用打开。 (#161 BY @LeaWron)\n\n• 在聊天输入框或控件中操作时，不再误触看板快捷键。 (#165 BY @lawzava)",
+              "en": "• Long-press a web link in a reply on mobile to copy its address. (#153 BY @bowenshi-ai)\n\n• Select an image path on a remote host to preview it in the client. (#156 BY @yJader)\n\n• Workspace video links open in Paseo’s file panel. (#157 BY @cmjang)\n\n• Markdown reference links now work when the definition is in a different block. (#155 BY @akashiceth)\n\n• With block details off, file links open in the system’s default app. (#161 BY @LeaWron)\n\n• Board shortcuts no longer fire while a chat control or input has focus. (#165 BY @lawzava)"
+            },
+            "images": []
+          }
+        ]
+      },
+      "zh": [
+        "在 Android 和 iOS 上，向上翻看长对话、向下回到最新消息，或上下滑动任务看板时，卡顿和内容跳动都更少了。",
+        "性能优化 · 模拟 iOS 滚动时，设置读取调用减少 91.7%。在 500 张卡片的看板基准测试中，按标题筛选的计算耗时降低 32.8%。",
+        "新增繁体中文、日语和韩语界面，可跟随 Paseo 或单独设置。",
+        "可直接在看板上停止远程任务。共享看板会随权限变化更新，修复了已删除的卡片仍然显示、现有卡片意外消失的问题。",
+        "桌面端侧栏可以拉得更宽，分屏引用只会进入当前对话。Paseo 0.23 支持在主对话右侧打开网页。",
+        "Antigravity 额度耗尽的任务会进入「待查看」。简洁模式也会显示问题，可以拖动调整回答框的高度。",
+        "桌面看板的更新提醒可打开图文详情。",
+        "# 链接与快捷键修复",
+        "在手机上长按回复中的网页链接即可复制地址。 (#153 BY @bowenshi-ai)",
+        "点击远程主机上的图片路径，可直接在客户端预览。 (#156 BY @yJader)",
+        "工作区视频链接可在 Paseo 文件面板中打开。 (#157 BY @cmjang)",
+        "修复了 Markdown 链接和引用定义分处不同段落时无法打开的问题。 (#155 BY @akashiceth)",
+        "关闭「区块详情」后，文件链接会交给系统默认应用打开。 (#161 BY @LeaWron)",
+        "在聊天输入框或控件中操作时，不再误触看板快捷键。 (#165 BY @lawzava)"
+      ],
+      "en": [
+        "Reduced stutter on Android and iOS when scrolling up through long chats, back down to the latest message or through task lanes.",
+        "Performance · Simulated iOS scrolling triggered 91.7% fewer settings reads. In a 500-card board benchmark, title filtering took 32.8% less computation time.",
+        "Choose Traditional Chinese, Japanese or Korean, or follow Paseo’s language.",
+        "Stop remote tasks from the board. Shared boards now track permission changes and handle stale or disappearing cards more reliably.",
+        "Desktop sidebars can open wider. Quotes stay in the current pane, and Paseo 0.23 opens web links beside the main chat.",
+        "Antigravity quota failures move to Review. Questions remain visible in compact mode, and multiline answer fields can be resized.",
+        "Open illustrated release notes from desktop board notifications.",
+        "# Link and shortcut fixes",
+        "Long-press a web link in a reply on mobile to copy its address. (#153 BY @bowenshi-ai)",
+        "Select an image path on a remote host to preview it in the client. (#156 BY @yJader)",
+        "Workspace video links open in Paseo’s file panel. (#157 BY @cmjang)",
+        "Markdown reference links now work when the definition is in a different block. (#155 BY @akashiceth)",
+        "With block details off, file links open in the system’s default app. (#161 BY @LeaWron)",
+        "Board shortcuts no longer fire while a chat control or input has focus. (#165 BY @lawzava)"
+      ]
+    }
+  ]
+}
